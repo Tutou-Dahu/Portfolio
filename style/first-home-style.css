@@ -1,0 +1,83 @@
+@font-face {
+    font-family: Anton;
+    src: url(../resource/Anton-Regular.ttf);
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url(../resource/Oswald-VariableFont_wght.ttf);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background-color: #f5f5f5;
+}
+
+.frame {
+    border: 3px solid #222 ;
+    box-shadow: 0 6px rgba(0, 0, 0, 0.25);
+    width: 95%;
+    height: 690px;
+    background-color: #f3f3f3;
+    margin-top: 30px;
+}
+
+/* Navbar */
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 380px;
+    margin-top: 30px;
+}
+
+.nav-link-home {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+    font-size: 24px;
+    font-family: Oswald, sans-serif;
+    letter-spacing: 1px;
+}
+
+.nav-link-work, .nav-link-plan {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    font-size: 24px;
+    font-family: Oswald, sans-serif;
+    letter-spacing: 1px;
+}
+
+.nav-link-work:hover, .nav-link-plan:hover {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-top: 130px;
+}
+.title {
+    font-family: Anton, sans-serif;
+    font-size: 300px;
+    color: #222;
+    line-height: 1;
+}
+.subtitle {
+    margin-top: 30px;
+    font-family: Oswald, sans-serif;
+    color: rgba(0, 0, 0, 0.5);
+    letter-spacing: 1px;
+    font-size: 24px;
+    font-weight: bold;
+}

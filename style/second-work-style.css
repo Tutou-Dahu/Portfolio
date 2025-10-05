@@ -1,0 +1,153 @@
+@font-face {
+    font-family: Anton;
+    src: url(../resource/Anton-Regular.ttf);
+}
+
+@font-face {
+    font-family: Oswald;
+    src: url(../resource/Oswald-VariableFont_wght.ttf);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    background-color: #f5f5f5;
+}
+
+.frame {
+    border: 3px solid #222 ;
+    box-shadow: 0 6px rgba(0, 0, 0, 0.25);
+    width: 95%;
+    height: 3800px;
+    background-color: #f3f3f3;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+/* Navbar */
+.nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 380px;
+    margin-top: 30px;
+}
+
+.nav-link-work {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.5);
+    font-weight: bold;
+    font-size: 24px;
+    font-family: Oswald, sans-serif;
+    letter-spacing: 1px;
+}
+
+.nav-link-home, .nav-link-plan {
+    text-decoration: none;
+    color: #222;
+    font-weight: bold;
+    font-size: 24px;
+    font-family: Oswald, sans-serif;
+    letter-spacing: 1px;
+}
+
+.nav-link-home:hover, .nav-link-plan:hover {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+/* Hero Section */
+.hero {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.title {
+    font-family: Anton, sans-serif;
+    font-size: 225px;
+    line-height: 1;
+    color: #222;
+    letter-spacing: 2px;
+    margin-bottom: 50px;
+}
+
+.subtitle {
+    font-family: Anton, sans-serif;
+    font-size: 60px;
+    font-weight: lighter;
+    color: #222;
+    margin-bottom: 30px;
+    margin-top: 30px;
+    padding: 20px;
+}
+
+.text {
+    font-family: Oswald, sans-serif;
+    font-size: 24px;
+    line-height: 1.7;
+    text-align: left;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* Python Section */
+.python {
+    margin-left: 30px;
+    margin-right: 30px;
+    border-top: 2px solid #222;
+}
+
+.img1 {
+    width: 420px;
+    height: 300px;
+}
+
+/* Usability Heuristics Section */
+.usability {
+    margin-left: 30px;
+    margin-right: 30px;
+    border-top: 2px solid #222;
+}
+
+.flex-usability {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.img2 {
+    width: 600px;
+    height: 400px;
+    margin-right: 90px;
+}
+
+/* Web Design Section */
+.design {
+    margin-left: 30px;
+    margin-right: 30px;
+    border-top: 2px solid #222;
+}
+
+.img3 {
+    width: 420px;
+    height: 700px;
+}
+
+/* Web Development Section */
+.development {
+    margin-left: 30px;
+    margin-right: 30px;
+    border-top: 2px solid #222;
+}
+
+.img4 {
+    width: 95%;
+}
